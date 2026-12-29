@@ -84,32 +84,6 @@ or the decision is REJECT or ESCALATE. NPV uses a 10% discount rate.
 Python, LangChain, LangGraph (Supervisor), Groq, Pydantic, DuckDuckGo search,
 LangSmith, Docker.
 
-## Setup
-
-Copy `.env.example` to `.env` and set your values, including `GROQ_API_KEY`.
-Write each line as `NAME=value`, with no spaces or quotes.
-
-### Run locally (Windows PowerShell)
-
-```powershell
-python -m venv air
-air\Scripts\activate
-python -m pip install .
-python main.py --case 0
-```
-
-### Run with Docker
-
-```powershell
-docker build -t fincouncil:v1 .
-docker run --rm --env-file .env fincouncil:v1 --case 0
-```
-
-Or with Docker Compose:
-
-```powershell
-docker compose up --build
-```
 
 ## Sample cases
 
